@@ -1,49 +1,21 @@
-# Starlight Starter Kit: Basics
+# 星桥 AstraBridge Docs
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+星桥文档、API 使用指南与 AI 最佳实践的公开源码。
 
-```
-npm create astro@latest -- --template starlight
-```
+- 正式文档站：https://docs.astrabridgeapi.com/
+- AI 最佳实践：https://docs.astrabridgeapi.com/practice/ai-knowledge-workflow/
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+基于 Astro + Starlight，构建产物为静态网页。文章位于 src/content/docs/，公开配图位于 public/illustrations/。不包含主站 API 服务、生产部署凭据或用户资料。
 
-## 🚀 Project Structure
+## 本地开发
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+使用与 Astro 版本兼容的 Node.js（当前开发使用 Node.js 24）：
 
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
+    npm ci
+    npm run dev
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+## 静态构建
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+    npm run build
 
-Static assets, like favicons, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+产物在 dist/，用 npm run preview 本地检查。维护者通过 Git 记录每次源文件变更，再将验证后的 dist/ 发布到独立文档站静态托管目录；不直接修改 API 主站。生产部署由授权维护者执行。
