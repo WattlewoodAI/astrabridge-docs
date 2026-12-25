@@ -19,3 +19,5 @@
     npm run build
 
 产物在 dist/，用 npm run preview 本地检查。维护者通过 Git 记录每次源文件变更，再将验证后的 dist/ 发布到独立文档站静态托管目录；不直接修改 API 主站。生产部署由授权维护者执行。
+
+发布新的正式文章后，同步更新 public/sitemap.xml；robots.txt 允许公开文档的抓取，尚未验收的示例页保留 noindex。
