@@ -1,0 +1,36 @@
+:root {
+  --sl-color-accent-low: #31205f;
+  --sl-color-accent: #a78bfa;
+  --sl-color-accent-high: #ede9fe;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #ede9fe;
+  --sl-color-accent: #6a3de8;
+  --sl-color-accent-high: #42239a;
+}
+.site-title {
+  font-size: 1.0625rem;
+  gap: 0.5rem;
+}
+.site-title img {
+  height: 1.5rem;
+}
+.right-group .social-icons a[href="https://astrabridgeapi.com/dashboard"] {
+  gap: 0.35rem;
+  font-size: 0.875rem;
+  align-items: center;
+}
+.right-group .social-icons a[href="https://astrabridgeapi.com/dashboard"] .sr-only {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  clip-path: none;
+  white-space: nowrap;
+}
+
+@media (min-width: 50rem) {
+  html[data-has-sidebar] .icp-footer { display: none; }
+}
