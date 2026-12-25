@@ -15,7 +15,7 @@ export default defineConfig({
       components: { Footer: './src/IcpFooter.astro', Sidebar: './src/IcpSidebar.astro' },
       sidebar: [
         { label: '快速入门', items: [{ label: '第一次接入星桥 API', slug: 'guides/example' }] },
-        { label: 'AI 最佳实践', items: [{ label: '多个 AI 如何共享同一份工作事实？', slug: 'practice/ai-knowledge-workflow' }] },
+        { label: 'AI 最佳实践', items: [{ label: 'Waymark：让多个 AI 共用一个长期记忆库', slug: 'practice/ai-knowledge-workflow' }] },
       ],
     }),
   ],
